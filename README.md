@@ -2,6 +2,8 @@
 
 I'm a dedicated Computer Science student at BINUS University, currently in my 2nd year. With a strong foundation in software engineering principles and problem solving, I'm passionate about the potential of Artificial Intelligence, Machine Learning and Deep Learning to push new innovation. My coursework and some of my projects have focused on learning and using AI and ML like predictive modeling. I'm currently learning Deep Learning to further my knowledge of AI and seeking a Computer Science related internship. 
 
+My Linkedin Profile: www.linkedin.com/in/athallah-pasha-ramadhan
+
 
 <!--
 **Atshara02/Atshara02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
